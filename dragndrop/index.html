@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>File Upload App & Gallery</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <div class="app-layout">
+            <aside class="sidebar">
+                <h3>Gallery</h3>
+                <div id="gallery" class="gallery">
+                    <p class="empty-msg">No uploads yet</p>
+                </div>
+            </aside>
+
+            <main class="main-content">
+                <div class="upload-container">
+                    <h2>Upload File</h2>
+
+                    <div class="drop-zone" id="drop-zone">
+                        <span class="drop-zone__prompt"
+                            >Drag & Drop file here or
+                            <span class="browse-btn">Browse</span></span
+                        >
+                        <input
+                            type="file"
+                            name="file"
+                            class="drop-zone__input"
+                            id="fileInput"
+                        />
+                    </div>
+
+                    <div class="file-info" id="fileInfo" style="display: none">
+                        Selected file: <span id="fileName"></span>
+                    </div>
+
+                    <button id="uploadBtn" class="upload-btn">
+                        Upload / Send
+                    </button>
+
+                    <div id="message" class="message"></div>
+                    <p class="limit-info">Max size: 100 GB</p>
+                </div>
+            </main>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
